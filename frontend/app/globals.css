@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.5rem;
+    --chart-1: 221.2 83.2% 53.3%;
+    --chart-2: 142.1 76.2% 36.3%;
+    --chart-3: 262.1 83.3% 57.8%;
+    --chart-4: 24.6 95% 53.1%;
+    --chart-5: 332.8 71.5% 52.7%;
+    --chart-6: 191.6 91.4% 36.5%;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 5.9%;
+    --card-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+    --chart-1: 217.2 91.2% 59.8%;
+    --chart-2: 142.1 70.6% 45.3%;
+    --chart-3: 262.1 83.3% 67.8%;
+    --chart-4: 24.6 95% 63.1%;
+    --chart-5: 332.8 71.5% 62.7%;
+    --chart-6: 191.6 91.4% 46.5%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .kanban-card {
+    @apply p-3 rounded-lg border bg-card cursor-grab active:cursor-grabbing transition-all hover:shadow-md hover:border-primary/30;
+  }
+  .kanban-card.dragging {
+    @apply opacity-50 shadow-lg;
+  }
+  .kanban-column {
+    @apply flex flex-col gap-3 p-3 rounded-xl bg-muted/30 border border-border min-h-[200px];
+  }
+  .kanban-column.drag-over {
+    @apply border-primary/50 bg-primary/5;
+  }
+  .stat-card {
+    @apply p-5 rounded-xl border bg-card transition-all hover:shadow-md hover:border-primary/20;
+  }
+  .tool-section {
+    @apply p-4 rounded-xl border bg-card space-y-3;
+  }
+}

@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.next/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+*.egg
+
+# IDE
+.idea/
+.vscode/
+*.sw?
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database
+backend/data/jobforge.db
+
+# Build output
+dist/
+build/
+
+# Uploads
+backend/uploads/
+tailored/
+
+# Large binaries
+*.node
+*.dll
+*.so
+*.dylib
+
+# OS files
+
+# Python cache
+*.pyc
